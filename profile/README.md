@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://emerra.io/logo.png" alt="Emerra" width="120" />
+  <img src="https://emerra.io/logo/svg/logo-color.svg" alt="Emerra" width="120" />
 </p>
 
 <h1 align="center">Emerra</h1>
